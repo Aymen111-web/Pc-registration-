@@ -37,7 +37,7 @@ The PC Registration System helps users register, store, update, and manage perso
 * Database: **MySQL**
 * Database Connectivity: **JDBC**
 * UI: **Java Swing / JavaFX**
-* IDE: **NetBeans / IntelliJ / Eclipse**
+* IDE: **NetBeans / IntelliJ / 
 
 ---
 
@@ -51,7 +51,7 @@ The PC Registration System helps users register, store, update, and manage perso
 
 ---
 
-## 📂 Project Structure (Example)
+ 📂 Project Structure (Example)
 
 ```
 pc-registration-system/
@@ -68,7 +68,7 @@ pc-registration-system/
 
 ---
 
-## 🗄 Database Structure (Example)
+ 🗄 Database Structure (Example)
 
 **Table: pc_details**
 
