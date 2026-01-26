@@ -115,7 +115,7 @@ pc-registration-system/
 ## 👨‍💻 Developed By
 
 **PC Registration System Project**
-Software Engineering Student
+Aymen mohammed
 
 ---
 
