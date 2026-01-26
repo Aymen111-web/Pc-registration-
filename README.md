@@ -125,4 +125,4 @@ This project is developed for educational purposes only.
 
 ---
 
-💻 *Register smarter. Manage bett
+
